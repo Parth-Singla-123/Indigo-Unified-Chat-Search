@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+}
+
+body,
+html {
+  height: 100%;
+}
+
+.font-poppins {
+  font-family: "Poppins", sans-serif;
+}
+
+.font-bauhaus {
+  font-family: "Bauhaus Md Bt", "Poppins", "Arial Black", sans-serif;
+}
+
+/* Custom chat window background gradient */
+.copilotKitChatBody {
+  background: linear-gradient(180deg, #FEFEFE 0%, rgba(255, 255, 255, 0.958959) 20.73%, #F7F9FE 41.56%, #ECF7FC 194.57%) !important;
+}
+
+.copilotKitMessages {
+  background: transparent !important;
+}
+
+.copilotKitInputContainer {
+  background: transparent !important;
+}
+
+.copilotKitSidebar .copilotKitWindow {
+  box-shadow: none !important;
+  border-left: 1px solid #E2EBF2 !important;
+}
+
+.copilotKitHeader {
+  border-bottom-color: #E2EBF2 !important;
+}

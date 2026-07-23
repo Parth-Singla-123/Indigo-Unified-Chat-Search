@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Vector">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M9 0C9.41421 1.81058e-08 9.75 0.335786 9.75 0.75L9.75 17.25C9.75 17.6642 9.41421 18 9 18C8.58579 18 8.25 17.6642 8.25 17.25L8.25 0.75C8.25 0.335786 8.58579 -1.81058e-08 9 0Z" fill="var(--fill-0, #25304B)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0.75 8.25L17.25 8.25C17.6642 8.25 18 8.58579 18 9C18 9.41421 17.6642 9.75 17.25 9.75L0.75 9.75C0.335787 9.75 -3.62117e-08 9.41421 0 9C3.62117e-08 8.58578 0.335787 8.25 0.75 8.25Z" fill="var(--fill-0, #25304B)"/>
+</g>
+</svg>
